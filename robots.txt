@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://puntozodiacal.com/sitemap.xml
